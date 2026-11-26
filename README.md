@@ -320,6 +320,11 @@ This project was developed to explore how relational database
 systems work internally, with a focus on C++ programming,
 data structures, algorithms, correctness, and performance.
 
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
 ## 🤝 Connect With Me
 
 I'm always interested in learning new technologies, discussing software engineering, and connecting with fellow developers.
