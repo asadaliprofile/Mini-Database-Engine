@@ -1,0 +1,48 @@
+# CMake build directories
+/build/
+/build-release/
+/cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+Testing/
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+
+# Benchmark outputs
+/benchmark_results.csv
+
+# Local database and recovery artifacts
+*.db
+*.db.tmp
+*.db.bak
+*.db.corrupt
+*.db.recovery
+
+# Editor and IDE settings
+.vscode/
+.idea/
+.vs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.swp
+*.swo
+*~
